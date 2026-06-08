@@ -1,0 +1,170 @@
+/* ====================== RESET E GERAIS ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* ====================== HEADER ====================== */
+.topo {
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #334155;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    height: 65px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.logo-area span {
+    font-size: 1.8rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #60a5fa, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Menu */
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 0 8px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #3b82f6;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ====================== CONTEÚDO ====================== */
+.main, .pagina {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Seções principais */
+.main-texto {
+    text-align: center;
+    padding: 80px 20px;
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 20px;
+    margin-bottom: 50px;
+    border: 1px solid #334155;
+}
+
+.main-texto h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #60a5fa, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.linha {
+    width: 100px;
+    height: 5px;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.botao {
+    display: inline-block;
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: all 0.4s ease;
+}
+
+.botao:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.5);
+}
+
+/* Cards */
+.professores, .calendario {
+    padding: 40px 20px;
+}
+
+.lista-professores, .lista-eventos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.professor-card, .evento-card {
+    background: rgba(30, 41, 59, 0.8);
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #475569;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.professor-card:hover, .evento-card:hover {
+    transform: translateY(-10px);
+    border-color: #60a5fa;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.professor-card h3 {
+    color: #60a5fa;
+    margin-bottom: 8px;
+}
+
+/* Imagem da escola */
+.apresentacao img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.apresentacao img {
+    width: 100%;
+    max-height: 520px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    filter: contrast(1.1) saturate(1.15) brightness(1.05); /* Melhora qualidade visual */
+    transition: all 0.4s ease;
+}
+
+.apresentacao img:hover {
+    filter: contrast(1.2) saturate(1.25) brightness(1.1);
+    transform: scale(1.02);
+}
